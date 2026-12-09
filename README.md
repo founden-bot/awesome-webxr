@@ -72,6 +72,7 @@
 
 - [Exokit Avatars](https://github.com/exokitxr/avatars) - A web-based avatar system that can load humanoid avatars in multiple different model formats and features arm+leg IK, facial animation via visemes, and more. The original repo is no longer maintained, but there is a more up-to-date fork available [here](https://github.com/msub2/avatars).
 - [VRoid](https://vroid.com/en) - Lets you create anime-styled 3D avatars that export to the highly-compatible .vrm format.
+- [Almighty VRM & Avatar Tools](https://almighty.you/tools) - Free client-side browser converters for turning FBX, GLB, Mixamo, PMX, and BVH animations into WebXR-ready VRM avatars and VRMA clips without uploading files.
 
 ## Communities
 
